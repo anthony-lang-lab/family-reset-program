@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reconnect: The Family Reset Program | Restore Peace, Motivation & Connection</title>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --warm-cream: #faf8f5;
+            --soft-sage: #7a9e7e;
+            --deep-teal: #2c5f5d;
+            --warm-coral: #d4756b;
+            --soft-gold: #d4a574;
+            --charcoal: #3d3d3d;
+            --light-gray: #f0eeea;
+        }
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            color: var(--charcoal);
+            background: var(--warm-cream);
+            line-height: 1.7;
+            font-size: 18px;
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 0 25px; }
+        .hero {
+            background: linear-gradient(135deg, var(--deep-teal) 0%, #1a3d3b 100%);
+            color: white;
+            padding: 80px 0 60px;
+            text-align: center;
+        }
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 14px;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+        }
+        .hero h1 {
+            font-family: 'Merriweather', serif;
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 25px;
+        }
+        .hero-subheadline {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            max-width: 650px;
+            margin: 0 auto 35px;
+            font-weight: 300;
+        }
+        .cta-button {
+            display: inline-block;
+            background: var(--soft-gold);
+            color: var(--charcoal);
+            padding: 20px 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(212,165,116,0.4);
+        }
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(212,165,116,0.5);
+        }
+        section { padding: 70px 0; }
+        .light-bg { background: white; }
+        .cream-bg { background: var(--warm-cream); }
+        .sage-bg { background: var(--soft-sage); color: white; }
+        .teal-bg { background: var(--deep-teal); color: white; }
+        h2 {
+            font-family: 'Merriweather', serif;
+            font-size: 2.2rem;
+            margin-bottom: 25px;
+            line-height: 1.3;
+        }
+        h3 {
+            font-family: 'Merriweather', serif;
+            font-size: 1.5rem;
+            margin: 35px 0 20px;
+            color: var(--deep-teal);
+        }
+        p { margin-bottom: 22px; }
+        .highlight-box {
+            background: var(--light-gray);
+            border-left: 4px solid var(--warm-coral);
+            padding: 25px 30px;
+            margin: 30px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .story-box {
+            background: white;
+            border: 1px solid #e0ddd5;
+            padding: 30px;
+            margin: 30px 0;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .checklist { list-style: none; margin: 25px 0; }
+        .checklist li {
+            padding: 12px 0 12px 35px;
+            position: relative;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+        .checklist li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--soft-sage);
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+        .module-box {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin: 20px 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            border-top: 4px solid var(--soft-gold);
+        }
+        .module-number {
+            display: inline-block;
+            background: var(--soft-gold);
+            color: white;
+            width: 40px;
+            height: 40px;
+            line-height: 40px;
+            text-align: center;
+            border-radius: 50%;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        .testimonial {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            margin: 25px 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            border-left: 4px solid var(--soft-sage);
+        }
+        .testimonial-text {
+            font-family: 'Merriweather', serif;
+            font-style: italic;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        .testimonial-author {
+            font-weight: 700;
+            color: var(--deep-teal);
+        }
+        .testimonial-detail {
+            font-size: 0.95rem;
+            color: #666;
+        }
+        .guarantee-box {
+            background: linear-gradient(135deg, var(--soft-sage) 0%, #5d8a61 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 16px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .faq-item {
+            background: white;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+        }
+        .faq-question {
+            padding: 22px 25px;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-answer {
+            padding: 0 25px 22px;
+            color: #555;
+        }
+        .urgency-bar {
+            background: var(--warm-coral);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-weight: 600;
+        }
+        .price-box {
+            background: white;
+            border-radius: 16px;
+            padding: 50px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            margin: 40px 0;
+            border: 2px solid var(--soft-gold);
+        }
+        .price {
+            font-family: 'Merriweather', serif;
+            font-size: 4rem;
+            font-weight: 700;
+            color: var(--deep-teal);
+            margin: 20px 0;
+        }
+        .price-strike {
+            text-decoration: line-through;
+            color: #999;
+            font-size: 1.5rem;
+        }
+        footer {
+            background: var(--charcoal);
+            color: rgba(255,255,255,0.7);
+            text-align: center;
+            padding: 40px 0;
+            font-size: 0.95rem;
+        }
+        @media (max-width: 768px) {
+            .hero { padding: 60px 0 40px; }
+            section { padding: 50px 0; }
+            h2 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-badge">A 6-WEEK FAMILY RESET PROGRAM</div>
+        <h1>Your Teen Is Right There...<br>But You Feel Like You've Already Lost Them</h1>
+        <p class="hero-subheadline">The constant battles. The empty dinner table. The glazed eyes that barely look up from the screen. You're not failing as a parent—and your teen isn't broken. Something else has taken hold of your family. Here's how to get them back.</p>
+        <a href="#offer" class="cta-button">Start Your Family Reset →</a>
+    </div>
+</section>
+
+<section class="light-bg">
+    <div class="container">
+        <h2>It Started Small. Now It Feels Like You've Lost Control.</h2>
+        
+        <p>Remember when they used to tell you about their day? When family dinners meant laughter and stories, not three people staring at different screens?</p>
+        
+        <p>Now it's:</p>
+        
+        <div class="story-box">
+            <p><strong>The dinner table silence.</strong> You cook their favorite meal. You call them down three times. They finally appear, phone in hand, taking bites between scrolls. You ask about their day. "Fine," they mumble, not looking up. You try again. "Can I be excused?" They're gone before dessert.</p>
+        </div>
+        
+        <div class="story-box">
+            <p><strong>The bedroom door that's always closed.</strong> You used to tuck them in. Now you knock and hear "just a minute"—but that minute stretches to hours. When you finally insist they sleep, there's anger. Tears. "Everyone else stays up later." The fight isn't worth it. You retreat.</p>
+        </div>
+        
+        <div class="story-box">
+            <p><strong>The motivation that vanished.</strong> Activities they once loved? Abandoned. Grades slipping. "I'll do it later" becomes never. When you push, you're met with hostility or shutdown. The spark in their eyes—the one that used to light up when they talked about their passions—dimmed. Then went dark.</p>
+        </div>
+        
+        <h3>And the worst part? The guilt.</h3>
+        
+        <p>Because you let it happen. You gave them the phone so you could finish work. The tablet for the long car ride. The gaming console because "all their friends have one."</p>
+        
+        <p>You told yourself it was normal. Everyone does it. It's just how kids are now.</p>
+        
+        <div class="highlight-box">
+            <p><strong>But deep down, you know:</strong> This isn't the childhood you wanted for them. This isn't the family you imagined. And every day it continues, the distance grows wider.</p>
+        </div>
+    </div>
+</section>
+
+<section class="cream-bg">
+    <div class="container">
+        <h2>You're Fighting Something Bigger Than Bad Habits</h2>
+        
+        <p>You've tried. Heaven knows you've tried.</p>
+        
+        <p>The screen time limits that lasted three days before the meltdowns wore you down.</p>
+        
+        <p>The "tech-free Sundays" that ended in screaming matches and door slams.</p>
+        
+        <p>The conversations that turned into lectures. The trust that frayed with every password change, every app deletion, every battle you eventually surrendered because you were just... so... tired.</p>
+        
+        <h3>And underneath it all, the fear that keeps you awake at 2 AM:</h3>
+        
+        <p><em>What if this is who they're becoming?</em></p>
+        
+        <p>What if the child who used to curl up with you for stories, who lit up when they mastered a new skill, who looked at you like you hung the moon—what if that version of them is gone forever?</p>
+        
+        <div class="highlight-box">
+            <p><strong>Here's what you need to understand:</strong> You're not losing them to laziness. You're not losing them to bad parenting. You're losing them to something designed specifically to capture their attention—and never let go.</p>
+        </div>
+    </div>
+</section>
+
+<section class="teal-bg">
+    <div class="container">
+        <h2>This Is Not Your Fault. Here's What Actually Happened.</h2>
+        
+        <p>There's a reason this feels impossible. A reason why your parents didn't face this struggle. A reason why "just take away the phone" doesn't work.</p>
+        
+        <p><strong>Your child's brain is being hijacked.</strong></p>
+        
+        <p>Not by bad character. Not by poor parenting. By dopamine.</p>
+        
+        <p>Every notification, every like, every level up, every scroll—they all trigger the same brain chemical that slot machines are designed to exploit. The one that keeps gamblers pulling the lever. The one that creates addiction.</p>
+        
+        <p>Except this isn't a casino in Vegas. These slot machines are in their pocket. On their nightstand. At the dinner table. In the classroom. <strong>Everywhere.</strong></p>
+        
+        <h3>Here's what the research shows:</h3>
+        
+        <ul class="checklist">
+            <li>The average teen checks their phone 96 times per day—that's once every 10 minutes</li>
+            <li>Social media platforms employ behavioral psychologists specifically to maximize engagement</li>
+            <li>The adolescent brain is 4x more susceptible to addictive patterns than an adult brain</li>
+            <li>Every "pull to refresh" is engineered to create anticipation and reward—just like gambling</li>
+        </ul>
+        
+        <p><strong>You aren't fighting bad behavior. You're fighting billion-dollar companies with teams of experts whose sole job is to keep your child addicted.</strong></p>
+        
+        <p>No wonder willpower isn't enough. No wonder your boundaries crumble. No wonder you feel like you're losing.</p>
+    </div>
+</section>
+
+<section class="light-bg">
+    <div class="container">
+        <h2>There Is a Way Back. It's Not What You Think.</h2>
+        
+        <p>You don't need another app to block apps. You don't need to confiscate devices and weather the hurricane of resentment that follows. You don't need to accept that "this is just how it is now."</p>
+        
+        <p>What you need is a <strong>Family Reset.</strong></p>
+        
+        <p>A structured, compassionate, scientifically-grounded approach that doesn't just reduce screen time—it rebuilds the connection that technology has been replacing.</p>
+        
+        <div class="highlight-box">
+            <p><strong>Imagine:</strong> Family dinners where everyone stays until the conversation ends naturally. Weekends with activities that don't require WiFi. A teen who comes to you with problems instead of disappearing into their room. Bedtimes that happen without World War III. The sound of laughter—actual, audible, in-the-same-room laughter.</p>
+        </div>
+        
+        <p>This isn't a fantasy. This is what happens when you address the root instead of fighting the symptoms.</p>
+    </div>
+</section>
+
+<section class="cream-bg">
+    <div class="container">
+        <h2>The Reconnect Family Reset Program</h2>
+        <p style="color: #666; margin-bottom: 40px;">A 6-week guided journey to restore motivation, connection, and peace in your home—without constant battles or family warfare.</p>
+        
+        <div class="module-box">
+            <div class="module-number">1</div>
+            <h3>Understanding the Hijack (Week 1)</h3>
+            <p>Before you can fix it, you need to see it clearly. We'll walk through exactly what's happening in your teen's brain—no shame, no blame, just understanding.</p>
+            <ul class="checklist">
+                <li>The neuroscience of teen tech addiction (explained simply)</li>
+                <li>Why traditional parenting approaches make this worse</li>
+                <li>How to talk to your teen about this without them shutting down</li>
+            </ul>
+        </div>
+        
+        <div class="module-box">
+            <div class="module-number">2</div>
+            <h3>Repairing the Foundation (Week 2)</h3>
+            <p>You can't remove something without replacing it with something better. This week focuses on rebuilding the emotional connection that has eroded.</p>
+            <ul class="checklist">
+                <li>The 5-minute reconnection ritual that changes everything</li>
+                <li>How to get your teen to open up without interrogating them</li>
+                <li>Repairing trust when it's been damaged</li>
+            </ul>
+        </div>
+        
+        <div class="module-box">
+            <div class="module-number">3</div>
+            <h3>The Gentle Reset (Week 3)</h3>
+            <p>This is where we begin shifting the tech balance—not through force, but through agreement. We introduce the Replacement Principle.</p>
+            <ul class="checklist">
+                <li>The family tech agreement that actually works</li>
+                <li>Graduated reduction (no cold turkey required)</li>
+                <li>Handling the inevitable pushback with confidence</li>
+            </ul>
+        </div>
+        
+        <div class="module-box">
+            <div class="module-number">4</div>
+            <h3>Restoring Motivation (Week 4)</h3>
+            <p>Remember when your child had interests? Passions? Curiosity? It's still there—it's just been buried. This week focuses on excavating motivation.</p>
+            <ul class="checklist">
+                <li>Identifying and nurturing dormant interests</li>
+                <li>The "minimum viable effort" approach to motivation</li>
+                <li>Helping your teen rediscover offline activities they enjoy</li>
+            </ul>
+        </div>
+        
+        <div class="module-box">
+            <div class="module-number">5</div>
+            <h3>The New Normal (Week 5)</h3>
+            <p>By now, you're seeing changes. This week is about solidifying them and handling the real world: school pressure, friend influence, weekend challenges.</p>
+            <ul class="checklist">
+                <li>Dealing with peer pressure and "everyone else's parents"</li>
+                <li>Managing school stress without screens as the escape</li>
+                <li>When to hold firm and when to be flexible</li>
+            </ul>
+        </div>
+        
+        <div class="module-box">
+            <div class="module-number">6</div>
+            <h3>Long-Term Success (Week 6)</h3>
+            <p>This isn't a 6-week fix and then back to chaos. This week creates your family's sustainable tech-life balance.</p>
+            <ul class="checklist">
+                <li>Creating your family's unique tech-life balance</li>
+                <li>The relapse prevention plan</li>
+                <li>Building a family identity beyond screens</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="sage-bg">
+    <div class="container">
+        <h2>What You'll Experience</h2>
+        <p style="margin-bottom: 40px;">This isn't just about less screen time. It's about what replaces it.</p>
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px;">
+            <div>
+                <h3 style="color: white; margin-top: 0;">🌅 Mornings Without Battles</h3>
+                <p>Your teen wakes up on time. Gets ready without constant reminders. Actually eats breakfast sitting down.</p>
+            </div>
+            <div>
+                <h3 style="color: white; margin-top: 0;">🍽️ Dinners That Last</h3>
+                <p>Everyone stays at the table. Conversations happen. Stories are shared. Laughter returns.</p>
+            </div>
+            <div>
+                <h3 style="color: white;">😴 Sleep That Restores</h3>
+                <p>Bedtimes become peaceful. Devices charge in your room. Your teen actually sleeps deeply.</p>
+            </div>
+            <div>
+                <h3 style="color: white;">💬 Conversations That Connect</h3>
+                <p>They tell you about their day. Their struggles. Their dreams. You become someone they want to talk to again.</p>
+            </div>
+            <div>
+                <h3 style="color: white;">🎯 Motivation That Returns</h3>
+                <p>Interests reawaken. Grades improve naturally. They try new things. The spark comes back.</p>
+            </div>
+            <div>
+                <h3 style="color: white;">🏠 A Home That Feels Like Home</h3>
+                <p>Peace. Laughter. Connection. The feeling that you're all on the same team again.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="light-bg">
+    <div class="container">
+        <h2>Parents Who've Been Where You Are</h2>
+        
+        <div class="testimonial">
+            <p class="testimonial-text">"I was skeptical. We'd tried everything—apps, restrictions, punishments, rewards. Nothing worked for more than a week. Within three weeks of this program, my daughter started coming to dinner without being asked. By week five, she asked if we could have a 'no-phone hike' on Saturday. I cried."</p>
+            <div class="testimonial-author">Sarah M.</div>
+            <div class="testimonial-detail">Mom of 14-year-old daughter | Denver, CO</div>
+        </div>
+        
+        <div class="testimonial">
+            <p class="testimonial-text">"The biggest change wasn't the screen time reduction—it was that my son started talking to me again. Real conversations. About his fears, his friends, his future. For two years, I'd gotten nothing but grunts. Now he seeks me out. This program gave me my son back."</p>
+            <div class="testimonial-author">Michael T.</div>
+            <div class="testimonial-detail">Dad of 16-year-old son | Austin, TX</div>
+        </div>
+        
+        <div class="testimonial">
+            <p class="testimonial-text">"I felt like such a failure. Other parents seemed to have it together, and I couldn't even get my kids to look up from their phones. This program helped me understand it wasn't my fault—and gave me tools that actually worked."</p>
+            <div class="testimonial-author">Jennifer K.</div>
+            <div class="testimonial-detail">Mom of 13 and 15-year-old | Portland, OR</div>
+        </div>
+    </div>
+</section>
+
+<section class="cream-bg">
+    <div class="container">
+        <h2>"But What If..."</h2>
+        
+        <h3>"My teen will never agree to this."</h3>
+        <p>We hear this constantly. And yes, if you approach this as "I'm taking away your phone," you'll get resistance. But the Family Reset isn't about force—it's about collaboration. We give you the exact language and approach to get your teen on board.</p>
+        
+        <h3>"We've tried everything. Nothing works."</h3>
+        <p>You've tried restrictions. Punishments. Rewards. Willpower. But you haven't tried addressing the root cause while rebuilding connection at the same time. This program works because it doesn't just remove something—it replaces it with something better.</p>
+        
+        <h3>"I don't have time for a 6-week program."</h3>
+        <p>The program requires about 30-45 minutes per week of learning, plus implementing small changes into your existing routine. Compare that to the hours you're currently spending fighting about screens and worrying.</p>
+        
+        <h3>"What if it doesn't work for us?"</h3>
+        <p>See our guarantee below. But more importantly—what if it does? What if six weeks from now, you're having dinner conversations and you feel connected again?</p>
+    </div>
+</section>
+
+<section class="light-bg" id="offer">
+    <div class="container">
+        <h2>Everything Included in Your Family Reset</h2>
+        
+        <ul class="checklist">
+            <li><strong>Complete 6-Week Program:</strong> All modules, worksheets, and implementation guides</li>
+            <li><strong>Parent Toolkit:</strong> Scripts for difficult conversations and boundary-setting templates</li>
+            <li><strong>Teen Companion Guide:</strong> Age-appropriate materials to help your teen engage</li>
+            <li><strong>Weekly Live Q&A Calls:</strong> Get your questions answered by family therapists</li>
+            <li><strong>Private Community:</strong> Connect with other parents on the same journey</li>
+            <li><strong>Tech Agreement Templates:</strong> Customizable agreements that actually work</li>
+            <li><strong>Lifetime Access:</strong> Return to the materials whenever you need</li>
+        </ul>
+        
+        <div class="price-box">
+            <p style="font-size: 1.2rem; margin-bottom: 10px;">Your Investment in Your Family's Future</p>
+            <div class="price-strike">$497</div>
+            <div class="price">$297</div>
+            <p style="margin: 20px 0;">One-time payment. No subscriptions. Lifetime access.</p>
+            <a href="#checkout" class="cta-button" style="margin-top: 30px;">Start Your Family Reset →</a>
+        </div>
+    </div>
+</section>
+
+<section class="cream-bg">
+    <div class="container">
+        <div class="guarantee-box">
+            <h2 style="color: white; margin-top: 0;">The "Family Peace" Guarantee</h2>
+            <p style="font-size: 1.1rem; margin-bottom: 20px;">Join the program. Go through the first two weeks. Implement what you learn.</p>
+            <p style="font-size: 1.1rem; margin-bottom: 20px;">If you don't see a meaningful shift in your family dynamics—if dinners aren't calmer, if conversations aren't easier—simply email us for a full refund.</p>
+            <p style="font-size: 1.2rem; font-weight: 700; margin-bottom: 0;">No hoops. No questions. Just your money back.</p>
+        </div>
+    </div>
+</section>
+
+<section class="urgency-bar">
+    <div class="container">
+        <p>⚡ Early Access Pricing Ends Soon | Only 50 Spots Available at This Price</p>
+    </div>
+</section>
+
+<section class="light-bg">
+    <div class="container">
+        <h2>Frequently Asked Questions</h2>
+        
+        <div class="faq-item">
+            <div class="faq-question">How is this different from just taking away their phone?</div>
+            <div class="faq-answer">
+                <p>Taking away the phone creates a vacuum. Without something positive to replace screen time, teens just feel punished and resentful. The Family Reset focuses on rebuilding connection so reduced screen time feels like relief, not punishment.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">What if my teen refuses to participate?</div>
+            <div class="faq-answer">
+                <p>The program includes specific strategies for resistant teens. The key is approaching this as "us against the problem" rather than "you against your teen." Many parents are surprised when their "impossible" teen becomes willing to try.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">How long until we see results?</div>
+            <div class="faq-answer">
+                <p>Most families notice small shifts within the first week—less resistance, more willingness to talk. Significant changes typically emerge by weeks 3-4. By week 6, families report feeling like they've gotten their child back.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">Is this only for extreme cases?</div>
+            <div class="faq-answer">
+                <p>Not at all. Whether your teen is mildly distracted or deeply addicted, the principles work. The earlier you address this, the easier it is. But it's never too late.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">What if my teen has ADHD, anxiety, or other challenges?</div>
+            <div class="faq-answer">
+                <p>The program includes specific guidance for neurodivergent teens and those with mental health challenges. These kids are often more vulnerable to tech addiction, making this approach even more important.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="teal-bg" style="text-align: center;">
+    <div class="container">
+        <h2 style="color: white;">You Have a Choice to Make</h2>
+        <p style="font-size: 1.2rem; opacity: 0.95; max-width: 600px; margin: 0 auto 30px;">You can keep doing what you're doing. Keep fighting. Keep worrying. Keep watching the distance grow.</p>
+        <p style="font-size: 1.2rem; opacity: 0.95; max-width: 600px; margin: 0 auto 30px;">Or you can try something different. Something that addresses the root. Something that rebuilds instead of tears down.</p>
+        <p style="font-size: 1.3rem; font-weight: 700; max-width: 600px; margin: 0 auto 40px;">Your teen is still in there. Let's get them back.</p>
+        <a href="#checkout" class="cta-button" style="font-size: 1.2rem; padding: 25px 60px;">Start Your Family Reset →</a>
+        <p style="margin-top: 30px; opacity: 0.8;">Questions? Email us at hello@familyreset.com</p>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p style="font-size: 1.3rem; font-weight: 700; color: white; margin-bottom: 10px;">Reconnect</p>
+        <p>The Family Reset Program</p>
+        <p style="margin-top: 20px;">© 2026 Reconnect Family Programs. All rights reserved.</p>
+        <p style="margin-top: 10px; font-size: 0.85rem;">This program is not a substitute for professional mental health treatment. If your teen is experiencing severe depression, anxiety, or self-harm, please consult a licensed therapist.</p>
+    </div>
+</footer>
+
+</body>
+</html>
